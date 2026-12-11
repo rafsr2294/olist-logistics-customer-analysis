@@ -1,0 +1,16 @@
+route,seller_state,customer_state,total_route_shipments,avg_delivery_days,late_rate_pct,avg_item_freight_brl
+"SP -> AL",SP,AL,261,24.75,23.37,34.92
+"SP -> MA",SP,MA,499,21.99,19.04,38.46
+"SP -> PI",SP,PI,333,20.32,16.52,37.44
+"SP -> SE",SP,SE,210,21.24,16.19,39.02
+"SP -> RJ",SP,RJ,8365,16.17,13.92,20.38
+"SP -> CE",SP,CE,983,21.15,13.63,31.22
+"SP -> BA",SP,BA,2358,19.74,12.77,24.11
+"SP -> MS",SP,MS,490,15.93,12.24,22.50
+"SP -> PA",SP,PA,698,23.40,12.18,31.68
+"SP -> ES",SP,ES,1498,15.70,12.02,20.42
+"PR -> RJ",PR,RJ,996,17.14,11.95,22.83
+"SP -> TO",SP,TO,200,17.66,10.50,38.12
+"SP -> PB",SP,PB,344,20.58,10.17,41.09
+"SP -> PE",SP,PE,1151,18.86,9.82,30.89
+"MG -> BA",MG,BA,371,18.35,9.70,26.41

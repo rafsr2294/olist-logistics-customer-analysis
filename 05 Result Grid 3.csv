@@ -1,0 +1,6 @@
+weight_tier,total_items,item_share_pct,avg_weight_g,avg_freight_brl,total_freight_brl
+"1. Light (<= 500g)",47233,42.13,266.0,15.24,719688.98
+"2. Medium (501g - 2kg)",39632,35.35,1086.2,17.94,711163.19
+"3. Heavy (2kg - 10kg)",19945,17.79,4858.3,26.19,522336.21
+"4. Extra Heavy (> 10kg)",5265,4.70,15603.0,54.60,287485.75
+"Unknown / 0g",26,0.02,0.0,17.39,452.16

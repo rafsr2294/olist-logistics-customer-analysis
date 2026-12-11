@@ -1,0 +1,6 @@
+customer_segment,total_customers,customer_share_pct,avg_recency_days,avg_frequency,avg_monetary_brl,segment_total_gmv_brl,gmv_share_pct
+"At-Risk / Dormant (1x)",45422,48.65,364.0,1.00,159.79,7257851.04,47.07
+"Recent Standard Buyers (1x)",33842,36.25,129.1,1.00,126.84,4292523.70,27.84
+"Recent Big Spenders (1x)",11293,12.10,57.9,1.00,266.11,3005211.55,19.49
+"Champions / Loyal High-Value",1373,1.47,112.3,2.16,343.65,471829.71,3.06
+"Repeat Customers",1428,1.53,323.2,2.07,274.76,392357.75,2.54
