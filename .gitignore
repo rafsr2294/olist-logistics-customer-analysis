@@ -1,0 +1,13 @@
+﻿# File temporary Excel
+~$*
+
+# File CSV mentah (jangan di-push ke GitHub)
+*.csv
+!data/processed/*.csv
+
+# File sistem & sementara
+Thumbs.db
+Desktop.ini
+*.zip
+*.sqlite
+*.db
