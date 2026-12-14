@@ -6,8 +6,10 @@ Analisis end-to-end berbasis SQL terhadap **Brazilian E-Commerce Public Dataset 
 
 ```text
 olist-logistics-customer-analysis/
+├── CSV Package from Kaggle/             # 9 file CSV mentah dataset Olist (diabaikan via .gitignore)
+├── Excel Outcomes/                      # File .xlsx berisi result grids hasil eksekusi query tahap 02–06
+├── Graphs/                              # Grafik visualisasi (.png) dari lembar result grids tahap 03–06
 ├── data/
-│   ├── raw/                             # 9 file CSV mentah dari Kaggle (diabaikan via .gitignore)
 │   └── processed/                       # Hasil ekspor query/view SQL untuk visualisasi & dashboard
 ├── sql/
 │   ├── 01_schema_and_load.sql           # Pembuatan tabel & relasi (Primary/Foreign Key)
@@ -17,6 +19,6 @@ olist-logistics-customer-analysis/
 │   ├── 04_revenue_and_retention.sql     # Pendapatan, retensi pelanggan, & segmentasi RFM
 │   ├── 05_seller_product_geo.sql        # Performa seller, kategori produk, & sebaran geografis
 │   └── 06_cohort_and_reporting_views.sql# Analisis kohort & pembuatan VIEW siap pelaporan
-├── dashboard/                           # File dashboard & screenshot visualisasi akhir
+├── PORTOFOLIO DATA ANALISIS INDEPENDEN RAFLY LATE 2026.pdf
 ├── .gitignore
 └── README.md
